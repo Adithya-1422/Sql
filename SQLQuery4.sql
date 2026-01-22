@@ -1,0 +1,1 @@
+EXEC sp_rename 'Students.first_name', 'fname', 'COLUMN';

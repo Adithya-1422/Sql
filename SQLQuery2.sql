@@ -1,0 +1,1 @@
+ALTER TABLE Students ADD email VARCHAR(50);
